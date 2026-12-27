@@ -1,6 +1,6 @@
 cask "nextline" do
-  version "0.22.0"
-  sha256 "3f5a8d3f821cf72181834235362e7b8da5ee287142969ecb1f56d3a29a8c4356"
+  version "0.23.0"
+  sha256 "2e33f366124fc27f734e278c23c78fe0ec9abd0a738bb90369a22e4b60788ef2"
 
   url "https://zalex666.github.io/inline-autocomplete/Nextline-#{version}.dmg",
       verified: "zalex666.github.io/inline-autocomplete/"
